@@ -10,5 +10,7 @@ Interact with the instances
 Click on the colored squares 🟩🟦 to do the following actions:
 
 🖱️ Right click: Refresh - Refresh with F5 instance.
+
 🖱️ Right click: Kill instance. - Delete instance.
+
 🖱️ Right click: Screenshot - Saved in root folder.
