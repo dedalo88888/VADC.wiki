@@ -4,7 +4,7 @@ grafik
 <img width="472" height="150" alt="image" src="https://github.com/user-attachments/assets/1519552b-6eb5-4391-8778-86cfda12e909" />
 
 
-⬜​ - Instance is spawned. 🟨 - Instance is buffering. 🟩 - Instance is actively watching. 🟦​ - Instance is loggin in session correct.
+⬜​ - Not Instance Runnig 🟨 - Instance is buffering. 🟩 - Instance is actively watching. 🟦​ - Instance is loggin in session correct.
 
 Interact with the instances
 Click on the colored squares 🟩🟦 to do the following actions:
