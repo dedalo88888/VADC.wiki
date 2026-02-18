@@ -4,7 +4,7 @@ All the necessary configuration is located inside the **"Utilities"** folder. In
 * **kick_tokens**: To add your Kick tokens.
 * **Proxy_list**: Here you must enter your HTTP Proxies.
 
-### VADC Premium
+### 💎 [Unlock VADC Premium here](https://ko-fi.com/ddc_ddc)
 * **google_api_key**: Enter your Gemini API Keys here.
 * **prompt_audio**: Here you can set a prompt for **"Active Listening"**. I have included one that provides great results.
 * **prompt_ia**: Here you can set a prompt for **"Chat Reader" / "Active Listening"**. I have included one that provides great results.
